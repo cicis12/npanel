@@ -1,0 +1,83 @@
+/* Semantic application surfaces built from tailwind-palette.css. */
+:root,
+.light,
+.light-medium-contrast,
+.light-high-contrast {
+  color-scheme: light;
+  --app-primary: var(--color-md-amber-500);
+  --app-primary-hover: var(--color-md-amber-700);
+  --app-on-primary: #212121;
+  --app-background: #fdfcf9;
+  --app-foreground: #212121;
+  --app-card: #f1f0eb;
+  --app-muted: #e7e5df;
+  --app-topbar: var(--color-md-amber-500);
+  --app-sidebar: #f7f4e9;
+  --app-nav-selected: var(--color-md-amber-100);
+  --app-nav-selected-foreground: #212121;
+  /* Darker than the supplied secondary gray on amber-tinted surfaces. */
+  --app-muted-foreground: #616161;
+  --app-border: #d3d0c8;
+  --app-outline: #757575;
+  --app-ring: var(--color-md-light-green-800);
+  --app-accent: var(--color-md-light-green-500);
+  --app-accent-container: var(--color-md-light-green-100);
+  --app-on-accent-container: var(--color-md-light-green-900);
+  --app-positive: var(--color-md-light-green-900);
+  --app-destructive: #ba1a1a;
+  --app-on-destructive: #ffffff;
+}
+.light-medium-contrast {
+  --app-muted-foreground: #424242;
+  --app-border: #757575;
+  --app-outline: #616161;
+}
+.light-high-contrast {
+  --app-background: #ffffff;
+  --app-muted-foreground: #212121;
+  --app-border: #212121;
+  --app-outline: #212121;
+}
+.dark,
+.dark-medium-contrast,
+.dark-high-contrast {
+  color-scheme: dark;
+  --app-primary: var(--color-md-amber-500);
+  --app-primary-hover: var(--color-md-amber-300);
+  --app-on-primary: #212121;
+  --app-background: #1b1b1f;
+  --app-foreground: #e6e1e5;
+  --app-card: #292a30;
+  --app-muted: #35363c;
+  --app-topbar: var(--color-md-amber-700);
+  --app-sidebar: #202024;
+  --app-nav-selected: #474333;
+  --app-nav-selected-foreground: var(--color-md-amber-100);
+  --app-muted-foreground: #bdbdbd;
+  --app-border: #44444b;
+  --app-outline: #bdbdbd;
+  --app-ring: var(--color-md-amber-500);
+  --app-accent: var(--color-md-light-green-500);
+  --app-accent-container: var(--color-md-light-green-900);
+  --app-on-accent-container: var(--color-md-light-green-100);
+  --app-positive: var(--color-md-light-green-300);
+  --app-destructive: #ffb4ab;
+  --app-on-destructive: #690005;
+}
+.dark-medium-contrast {
+  --app-muted-foreground: #eeeeee;
+  --app-border: #9e9e9e;
+  --app-outline: #eeeeee;
+}
+.dark-high-contrast {
+  --app-primary: var(--color-md-amber-300);
+  --app-background: #000000;
+  --app-foreground: #ffffff;
+  --app-card: #121212;
+  --app-muted: #212121;
+  --app-muted-foreground: #ffffff;
+  --app-border: #bdbdbd;
+  --app-outline: #ffffff;
+  --app-accent-container: #212121;
+  --app-on-accent-container: var(--color-md-light-green-a100);
+}

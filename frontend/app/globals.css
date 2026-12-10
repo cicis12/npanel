@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "./palette.css";
+@import "./theme.css";
+
+@theme inline {
+  --color-background: var(--app-background);
+  --color-foreground: var(--app-foreground);
+  --color-primary: var(--app-primary);
+  --color-primary-foreground: var(--app-on-primary);
+  --color-primary-hover: var(--app-primary-hover);
+  --color-card: var(--app-card);
+  --color-muted: var(--app-muted);
+  --color-muted-foreground: var(--app-muted-foreground);
+  --color-border: var(--app-border);
+  --color-outline: var(--app-outline);
+  --color-ring: var(--app-ring);
+  --color-accent: var(--app-accent);
+  --color-accent-container: var(--app-accent-container);
+  --color-accent-container-foreground: var(--app-on-accent-container);
+  --color-positive: var(--app-positive);
+  --color-destructive: var(--app-destructive);
+  --color-destructive-foreground: var(--app-on-destructive);
+  --color-topbar: var(--app-topbar);
+  --color-sidebar: var(--app-sidebar);
+  --color-nav-selected: var(--app-nav-selected);
+  --color-nav-selected-foreground: var(--app-nav-selected-foreground);
+}
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+button,
+select,
+input[type="checkbox"] {
+  cursor: pointer;
+}
+input[type="checkbox"] {
+  accent-color: var(--app-ring);
+  width: 1.1rem;
+  height: 1.1rem;
+}
